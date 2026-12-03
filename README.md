@@ -4,6 +4,8 @@ Calculadora is a calculator smart contract built with Solidity 0.8.34 and tested
 
 The focus of the project is testing: 10 unit tests, 1 fuzz test and 100% coverage.
 
+Built while following a Blockchain Accelerator course.
+
 ## Concepts practiced
 
 - Foundry project setup: `forge build`, `forge test`, `forge coverage`
